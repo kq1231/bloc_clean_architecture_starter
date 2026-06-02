@@ -1,0 +1,20 @@
+# Flutter Flavorizr configuration — generates native platform configs only.
+# We handle the Dart side ourselves (Flavor enum + FlavorConfig).
+#
+# Run with native-only processors:
+#   flutter pub run flutter_flavorizr -p assets:download,assets:extract,android:androidManifest,android:flavorizrGradle,android:buildGradle,android:dummyAssets,ios:xcconfig,ios:buildTargets,ios:schema,ios:dummyAssets,ios:plist,ios:launchScreen,assets:clean
+flavors:
+  dev:
+    app:
+      name: "Bloc Starter (Dev)"
+    android:
+      applicationId: "com.starter.bloc_clean_architecture_starter.dev"
+    ios:
+      bundleId: "com.starter.blocCleanArchitectureStarter.dev"
+  prod:
+    app:
+      name: "Bloc Starter"
+    android:
+      applicationId: "com.starter.bloc_clean_architecture_starter"
+    ios:
+      bundleId: "com.starter.blocCleanArchitectureStarter"
